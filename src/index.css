@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.animated-bg {
+  position: relative;
+  min-height: 100vh;
+  background: #293a6e;
+  overflow: hidden;
+}
+
+/* floating particles */
+.animated-bg::before,
+.animated-bg::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.55;
+  animation: moveAcross 22s linear infinite;
+  z-index: 0;
+}
+
+.animated-bg::before {
+  top: -120px;
+  left: -200px;
+  background: radial-gradient(circle, #4f46e5, #3b82f6);
+}
+
+.animated-bg::after {
+  bottom: -200px;
+  right: -200px;
+  background: radial-gradient(circle, #9333ea, #2563eb);
+  animation-duration: 28s;
+  animation-direction: reverse;
+}
+
+@keyframes moveAcross {
+  0% {
+    transform: translate(-200px, -100px) scale(1);
+  }
+  25% {
+    transform: translate(150px, -50px) scale(1.1);
+  }
+  50% {
+    transform: translate(100px, 120px) scale(1.05);
+  }
+  75% {
+    transform: translate(-150px, 80px) scale(1.12);
+  }
+  100% {
+    transform: translate(-200px, -100px) scale(1);
+  }
+}
+
+/* Hide scrollbar but keep scrolling */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE + Edge */
+  scrollbar-width: none;    /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;            /* Chrome, Safari */
+}
+
+/* Custom white calendar icon for date inputs */
+
+/* hide default icon but keep it clickable */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* add our own white icon */
+input[type="date"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 24 24'%3E%3Cpath d='M7 10h2v2H7v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2zM7 14h2v2H7v-2zm4 0h2v2h-2v-2zm4 0h2v2h-2v-2z'/%3E%3Cpath d='M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v15c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 17H5V8h14v12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 22px;
+}
