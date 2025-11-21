@@ -1,70 +1,107 @@
-# Getting Started with Create React App
+## Table of Contents
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+- [Introduction](#introduction)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Technologies Used](#technologies-used)
+- [Contributing](#contributing)
+- [Contact](#contact)
+- [License](#license)
+- [Hacktoberfest](#hacktoberfest)
 
-## Available Scripts
+## Introduction
 
-In the project directory, you can run:
+Task Management Dashboard built using React.js & Tailwind CSS, focused on productivity and Clean UI with interactive animations.
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Create, edit and delete tasks.
+- Real-time search filtering.
+- Due date scheduling.
+- Priority levels (Immediate, High, Medium, Low).
+- Fully responsive design.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Installation
 
-### `npm test`
+To run this project locally, follow these steps:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Clone the repository:
 
-### `npm run build`
+   ```bash
+   git clone https://github.com/thamizhselvan-dev/Task-Management.git
+   cd Task-Management
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install the dependencies:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+   ```bash
+   npm install
 
-### `npm run eject`
+   ```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Start the development server:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+   ```bash
+   npm start
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+4. Open your browser and navigate to http://localhost:3000
 
-## Learn More
+## Usage
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+To use this portfolio:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Customize the content in the `src` directory to reflect your personal information and projects.
+2. Update the `src/components` directory to adjust the structure and layout as needed.
+3. Deploy the application to your preferred hosting service (e.g., GitHub Pages, Netlify, Vercel).
 
-### Code Splitting
+## Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- **React**: JavaScript library for building user interfaces.
+- **React Router**: Library for routing in React applications.
+- **Styled Components**: Library for styling React components.
+- **Tailwind CSS**: Integrated the Tailwind CSS.
+- **GitHub Pages**: Hosting services for deployment.
 
-### Analyzing the Bundle Size
+## Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Contributions are what make the open source community such an amazing place to be learn, inspire, and create. Any contributions you make are greatly appreciated.
 
-### Making a Progressive Web App
+If you have a suggestion that would make this better, please fork the repository and create a pull request. You can also simply open an issue with the tag "enhancement".
+Don't forget to give the project a star! Thanks again!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Fork the Project
 
-### Advanced Configuration
+1. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+2. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+3. Push to the Branch (`git push origin feature/AmazingFeature`)
+4. Open a Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Contact
 
-### Deployment
+Feel free to reach out if you have any questions or suggestions:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Email: leadinglimat@gmail.com
+- LinkedIn: [Thamizh Selvan](https://www.linkedin.com/in/thamizh-selvan-ui-developer)
+- Portfolio: [Latest Portfolio](https://thamizh-react-portfolio.vercel.app)
 
-### `npm run build` fails to minify
+Thank you for visiting my portfolio!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## License
+
+This project is licensed under the MIT License. See the LICENSE file for details. ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
+## Hacktoberfest
+
+Welcome Hacktoberfest contributors! We’re excited to be a part of Hacktoberfest 2025 and invite developers of all levels to contribute to this project.
+
+**How to Participate:**
+- Pick any issue labeled [`hacktoberfest`](https://github.com/thamizhselvan-dev/Task-Management/labels/hacktoberfest), [`good first issue`](https://github.com/thamizhselvan-dev/Task-Management/labels/good%20first%20issue), or [`help wanted`](https://github.com/thamizhselvan-dev/Task-Management/labels/help%20wanted).
+- Read our [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and setup instructions.
+- Make your pull request in October and ensure it follows our code standards.
+
+**We offer support and code reviews for all contributors—beginners are especially welcome!**
+
